@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>luscious — Take a Taste, Come Join Us</title>
+  <meta name="description" content="Explore authentic Chinese dishes, handmade dumplings, savory stir-fries, and weekly recipes delivered to your inbox.">
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Swiper.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-canvas" id="smooth-wrapper">
+    <!-- Subtle Carrara marble texture overlay -->
+    <div class="marble-overlay" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         HEADER NAVIGATION BAR ("luscious")
+    ========================================================== -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#hero" class="brand-logo js-header-reveal">luscious</a>
+
+        <button
+          type="button"
+          class="mobile-nav-toggle"
+          id="mobileNavToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="header-nav" id="primaryNav" aria-label="Primary Navigation">
+          <a href="#hero" class="nav-link js-header-reveal">Dumplings</a>
+          <a href="#newsletter" class="nav-link js-header-reveal">Recipes</a>
+          <a href="#menu" class="nav-link js-header-reveal">Food Menu</a>
+          <a href="#menu" class="nav-link js-header-reveal">Order Now</a>
+          <button type="button" class="btn-login js-header-reveal" id="loginBtn">Login</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- =========================================================
+           HERO SECTION
+      ========================================================== -->
+      <section class="hero-section" id="hero" aria-label="Introduction">
+        <!-- Corner floating flat-lay ingredients -->
+        <img
+          src="assets/hero-spoons.png"
+          alt=""
+          class="floating-item hero-spoons is-multiply"
+          data-speed="-0.14"
+          data-rotate="5"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/hero-tomatoes.png"
+          alt=""
+          class="floating-item hero-tomatoes is-multiply"
+          data-speed="0.16"
+          data-rotate="-6"
+          aria-hidden="true"
+        >
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1 class="hero-title js-hero-reveal">
+              Take a taste<br>
+              Come join us.
+            </h1>
+            <p class="hero-subtitle js-hero-reveal">
+              Life is so endlessly delicious.
+            </p>
+            <p class="hero-description js-hero-reveal">
+              Dumpling is a broad classification for a dish that consists of pieces of
+              dough made from a variety of starch sources wrapped around a filling,
+              or of dough with no filling.
+            </p>
+            <div class="hero-actions js-hero-reveal">
+              <a href="#menu" class="btn-primary" id="exploreBtn">Explore Now</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-dumplings-wrap" data-speed="0.12" data-rotate="6">
+              <img
+                src="assets/hero-dumplings.jpg"
+                alt="Steamed dumplings in a wooden bowl with bamboo chopsticks"
+                class="hero-dumplings-img is-multiply"
+              >
+            </div>
+            <div class="hero-sauce-wrap" data-speed="0.2" data-rotate="-6">
+              <img
+                src="assets/hero-sauce.png"
+                alt="Red chili dipping sauce garnished with fresh basil and peppercorns"
+                class="hero-sauce-img is-multiply"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           MENU SECTION ("What's on our Plate")
+      ========================================================== -->
+      <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+        <!-- Floating flat-lay accents -->
+        <img
+          src="assets/ing-peas-bowls.png"
+          alt=""
+          class="floating-item float-peas is-multiply"
+          data-speed="-0.18"
+          data-rotate="8"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-lobster.png"
+          alt=""
+          class="floating-item float-lobster is-multiply"
+          data-speed="0.15"
+          data-rotate="-6"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-spinach-garlic.png"
+          alt=""
+          class="floating-item float-garlic-onion is-multiply"
+          data-speed="-0.14"
+          data-rotate="5"
+          aria-hidden="true"
+        >
+
+        <div class="container">
+          <header class="section-header js-scroll-fade">
+            <h2 class="section-title" id="menu-heading">What&rsquo;s on our Plate</h2>
+            <p class="section-subtitle">Please serve yourself without any hesitate</p>
+
+            <nav class="menu-tabs" role="tablist" aria-label="Menu Categories">
+              <button
+                type="button"
+                class="menu-tab"
+                role="tab"
+                aria-selected="false"
+                data-category="appetizers"
+                data-slide="0"
+              >
+                Appetizers
+              </button>
+              <button
+                type="button"
+                class="menu-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-category="main"
+                data-slide="3"
+              >
+                Main Dish
+              </button>
+              <button
+                type="button"
+                class="menu-tab"
+                role="tab"
+                aria-selected="false"
+                data-category="dessert"
+                data-slide="6"
+              >
+                Dessert
+              </button>
+            </nav>
+          </header>
+
+          <!-- Swiper.js Showcase Carousel -->
+          <div class="menu-carousel-wrap js-scroll-fade">
+            <div class="swiper menu-swiper" aria-label="Featured dishes carousel">
+              <div class="swiper-wrapper">
+                <!-- Appetizers (Slides 0 - 2) -->
+                <article class="swiper-slide dish-card" data-group="appetizers">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/hero-dumplings.jpg" alt="Steamed Jiaozi Dumplings" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Steamed Dumplings</h3>
+                  <p class="dish-desc">
+                    Hand-pleated parcels filled with seasoned pork and scallions, steamed until tender and served with chili sauce.
+                  </p>
+                </article>
+
+                <article class="swiper-slide dish-card" data-group="appetizers">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/dish-dumplings-alt.jpg" alt="Sesame Chili Dumplings" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Sesame Potstickers</h3>
+                  <p class="dish-desc">
+                    Crisp pan-seared dumplings finished with toasted black sesame seeds, ginger, and aromatic dipping sauce.
+                  </p>
+                </article>
+
+                <article class="swiper-slide dish-card" data-group="appetizers">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/ing-skillet-broccoli.jpg" alt="Charred Wok Broccoli" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Wok Garlic Greens</h3>
+                  <p class="dish-desc">
+                    Blistered tender broccoli florets tossed in a screaming-hot cast-iron skillet with roasted garlic and sea salt.
+                  </p>
+                </article>
+
+                <!-- Main Dish (Slides 3 - 5, default active) -->
+                <article class="swiper-slide dish-card" data-group="main">
+                  <div class="dish-plate-wrap dish-plate-wrap--tight">
+                    <img src="assets/dish-stirred-egg.png" alt="Stirred Egg" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Stirred Egg</h3>
+                  <p class="dish-desc">
+                    This might be the most common Chinese family dish. The dish is easy to cook, fry the stirred egg and sliced tomato.
+                  </p>
+                </article>
+
+                <article class="swiper-slide dish-card" data-group="main">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/dish-kung-pao.jpg" alt="Kung Pao Chicken" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Kung Pao Chicken</h3>
+                  <p class="dish-desc">
+                    When temperatures plummet and you&rsquo;re craving something warm and cozy, you can&rsquo;t go wrong with fluffy.
+                  </p>
+                </article>
+
+                <article class="swiper-slide dish-card" data-group="main">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/dish-pork-chops.jpg" alt="Sweet Pork Chops" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Sweet Pork Chops</h3>
+                  <p class="dish-desc">
+                    Sweet and sour dishes are popular among Chinese families. Although the ingredients and cooking methods.
+                  </p>
+                </article>
+
+                <!-- Dessert / Signature Sides (Slides 6 - 8) -->
+                <article class="swiper-slide dish-card" data-group="dessert">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/testimonial-spaghetti.jpg" alt="Sweet Tomato Noodles" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Sesame Longevity Bowl</h3>
+                  <p class="dish-desc">
+                    Silky hand-pulled noodles tossed in roasted sweet tomato glaze and fragrant garden basil leaves.
+                  </p>
+                </article>
+
+                <article class="swiper-slide dish-card" data-group="dessert">
+                  <div class="dish-plate-wrap">
+                    <img src="assets/dish-pork-alt.jpg" alt="Honey Glazed Bites" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Honey Glazed Bites</h3>
+                  <p class="dish-desc">
+                    Caramelized golden glazed cuts finished with toasted sesame and steamed garden vegetables.
+                  </p>
+                </article>
+
+                <article class="swiper-slide dish-card" data-group="dessert">
+                  <div class="dish-plate-wrap dish-plate-wrap--tight">
+                    <img src="assets/dish-stirred-egg.png" alt="Golden Harvest Plate" class="dish-plate-img is-multiply">
+                  </div>
+                  <h3 class="dish-title">Golden Harvest Plate</h3>
+                  <p class="dish-desc">
+                    Warm caramelized sweet medallions paired with crisp greens and bright citrus notes.
+                  </p>
+                </article>
+              </div>
+
+              <!-- Subtle pagination for touch/responsive browsing -->
+              <div class="swiper-pagination menu-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           TESTIMONIALS SECTION ("Let's see what other says")
+      ========================================================== -->
+      <section class="testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+        <!-- Floating flat-lay ingredients -->
+        <img
+          src="assets/ing-star-anise.png"
+          alt=""
+          class="floating-item float-anise-top is-multiply"
+          data-speed="-0.15"
+          data-rotate="8"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-fork-tomato.png"
+          alt=""
+          class="floating-item float-fork-tomato is-multiply"
+          data-speed="0.16"
+          data-rotate="-6"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-bok-choy.jpg"
+          alt=""
+          class="floating-item float-bokchoy is-multiply"
+          data-speed="-0.18"
+          data-rotate="8"
+          aria-hidden="true"
+        >
+
+        <div class="container testimonials-grid">
+          <div class="testimonial-visual">
+            <div class="spaghetti-wrap" data-speed="0.14" data-rotate="6">
+              <img
+                src="assets/testimonial-spaghetti.jpg"
+                alt="Fresh tomato noodles in a gold-rimmed ceramic bowl with chopsticks and parsley"
+                class="spaghetti-img is-multiply"
+              >
+            </div>
+          </div>
+
+          <div class="testimonial-content js-scroll-fade">
+            <header class="section-header align-left">
+              <h2 class="section-title" id="testimonials-heading">Let&rsquo;s see what other says</h2>
+              <p class="section-subtitle">Please serve yourself without any hesitate</p>
+            </header>
+
+            <div class="swiper testimonial-swiper" aria-label="Customer testimonials">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide testimonial-slide">
+                  <blockquote class="testimonial-quote">
+                    <span class="quote-mark quote-open" aria-hidden="true">&ldquo;</span>
+                    I&rsquo;m currently on the tour with Paula Abdul and while we were performing in town
+                    I came across your raw chocolate fudge at Whole Foods. OMG!! I was nice enough to
+                    share it with Paula Abdul, the Physical therapist and the glam squad. Of course
+                    they all agreed with me! So glad we are coming back next week
+                    <span class="quote-mark quote-close" aria-hidden="true">&rdquo;</span>
+                  </blockquote>
+                </div>
+
+                <div class="swiper-slide testimonial-slide">
+                  <blockquote class="testimonial-quote">
+                    <span class="quote-mark quote-open" aria-hidden="true">&ldquo;</span>
+                    The steamed dumplings and Kung Pao chicken brought back every warm memory of
+                    family Sunday dinners. Fresh ingredients, balanced spice, and textures that feel
+                    genuinely homemade from the very first bite.
+                    <span class="quote-mark quote-close" aria-hidden="true">&rdquo;</span>
+                  </blockquote>
+                </div>
+
+                <div class="swiper-slide testimonial-slide">
+                  <blockquote class="testimonial-quote">
+                    <span class="quote-mark quote-open" aria-hidden="true">&ldquo;</span>
+                    We subscribed for the weekly Chinese recipes and cooked the Stirred Egg with tomato
+                    that same evening. Simple steps, unforgettable aroma, and now it is our favorite
+                    weeknight staple in the kitchen!
+                    <span class="quote-mark quote-close" aria-hidden="true">&rdquo;</span>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Avatar Switcher linked to Swiper (middle avatar default active) -->
+            <div class="testimonial-avatars" role="tablist" aria-label="Select customer review">
+              <button
+                type="button"
+                class="avatar-btn"
+                data-slide="1"
+                aria-label="Read testimonial 1"
+                aria-selected="false"
+              >
+                <img src="assets/avatar-1.png" alt="Customer portrait 1">
+              </button>
+              <button
+                type="button"
+                class="avatar-btn is-active"
+                data-slide="0"
+                aria-label="Read featured testimonial"
+                aria-selected="true"
+              >
+                <img src="assets/avatar-2.png" alt="Featured customer portrait">
+              </button>
+              <button
+                type="button"
+                class="avatar-btn"
+                data-slide="2"
+                aria-label="Read testimonial 3"
+                aria-selected="false"
+              >
+                <img src="assets/avatar-3.png" alt="Customer portrait 3">
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           NEWSLETTER SECTION ("Easy recipes will send to your inbox")
+      ========================================================== -->
+      <section class="newsletter-section" id="newsletter" aria-labelledby="newsletter-heading">
+        <!-- Floating flat-lay ingredients -->
+        <img
+          src="assets/ing-purple-onion.png"
+          alt=""
+          class="floating-item float-news-onion is-multiply"
+          data-speed="-0.12"
+          data-rotate="8"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-spinach.png"
+          alt=""
+          class="floating-item float-news-greens is-multiply"
+          data-speed="-0.16"
+          data-rotate="-8"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-parsley.png"
+          alt=""
+          class="floating-item float-news-parsley is-multiply"
+          data-speed="0.14"
+          data-rotate="10"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-lemon.png"
+          alt=""
+          class="floating-item float-news-lemon is-multiply"
+          data-speed="0.12"
+          data-rotate="-10"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-skillet-broccoli.jpg"
+          alt=""
+          class="floating-item float-news-skillet is-multiply"
+          data-speed="-0.18"
+          data-rotate="-5"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-red-chili.png"
+          alt=""
+          class="floating-item float-news-chili is-multiply"
+          data-speed="0.15"
+          data-rotate="14"
+          aria-hidden="true"
+        >
+        <img
+          src="assets/ing-anise-pair.png"
+          alt=""
+          class="floating-item float-news-anise is-multiply"
+          data-speed="0.14"
+          data-rotate="12"
+          aria-hidden="true"
+        >
+
+        <div class="container newsletter-inner js-scroll-fade">
+          <h2 class="newsletter-title" id="newsletter-heading">
+            Easy recipes will send to your inbox
+          </h2>
+          <p class="newsletter-subtitle">
+            Get weekly updates on the newest Chinese<br>recipes in your mailbox!
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <img
+              src="assets/ing-bell-pepper.png"
+              alt=""
+              class="input-chili-accent is-multiply"
+              aria-hidden="true"
+            >
+            <input
+              type="email"
+              id="newsletterEmail"
+              class="newsletter-input"
+              placeholder="your email address"
+              aria-label="your email address"
+              required
+            >
+            <button type="submit" class="btn-subscribe">subscribe</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+    <footer class="site-footer" id="footer">
+      <img
+        src="assets/ing-pink-garlic.png"
+        alt=""
+        class="floating-item float-footer-garlic is-multiply"
+        data-speed="-0.12"
+        data-rotate="8"
+        aria-hidden="true"
+      >
+      <img
+        src="assets/ing-onion-ring.png"
+        alt=""
+        class="floating-item float-footer-onion is-multiply"
+        data-speed="0.14"
+        data-rotate="-10"
+        aria-hidden="true"
+      >
+
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-heading">Get Cooking</h3>
+          <ul class="footer-links">
+            <li><a href="#menu">Easy Asian Takeout</a></li>
+            <li><a href="#menu">Recipe Gallery</a></li>
+            <li><a href="#menu">Ingredients Guide</a></li>
+            <li><a href="#newsletter">Weekday Meal Plans</a></li>
+            <li><a href="#testimonials">Penang Tour</a></li>
+            <li><a href="#menu">Conversion Tool</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Information</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">About</a></li>
+            <li><a href="#footer">Disclosure</a></li>
+            <li><a href="#footer">Privacy Policy</a></li>
+            <li><a href="#footer">Giveaway Rules</a></li>
+            <li><a href="#footer">Giveaway Winners</a></li>
+            <li><a href="#newsletter">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Follow Us</h3>
+          <ul class="footer-links">
+            <li><a href="#newsletter">RSS Feeds</a></li>
+            <li><a href="#footer">Facebook</a></li>
+            <li><a href="#footer">Instagram</a></li>
+            <li><a href="#footer">Pinterest</a></li>
+            <li><a href="#footer">YouTube</a></li>
+            <li><a href="#footer">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Login Modal (triggered by Header "Login" button) -->
+  <div class="login-modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle" hidden>
+    <div class="login-modal-backdrop" id="loginBackdrop"></div>
+    <div class="login-modal-card">
+      <button type="button" class="login-modal-close" id="loginClose" aria-label="Close login modal">&times;</button>
+      <h2 class="login-modal-title" id="loginModalTitle">Welcome back to luscious</h2>
+      <p class="login-modal-sub">Sign in to save your favorite Chinese recipes and meal plans.</p>
+      <form class="login-form" id="loginForm" novalidate>
+        <input type="email" id="loginEmail" placeholder="Email address" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <button type="submit" class="btn-primary login-submit">Sign In</button>
+      </form>
+      <p class="login-feedback" id="loginFeedback" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Libraries: Swiper.js, GSAP, ScrollTrigger, Lenis -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <!-- Main ES6+ Application -->
+  <script src="main.js"></script>
+</body>
+</html>
